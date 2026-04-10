@@ -2846,4 +2846,5 @@ Emany Chiruza
 - [kimya](https://github.com/itsleviosa)
 - [Papia Karmakar](https://github.com/Papia-tech)
 - [Fathima Siyad](https://github.com/FATHIMALEARNS)
-- [Marlon](https://github.com/marlon123)
+- [Marlon](https://github.com/m)
+- [Leksi](https://github.com/mullermika713-del)
